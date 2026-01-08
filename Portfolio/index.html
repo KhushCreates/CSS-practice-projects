@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Khush Patel, Application Development student at RRC Polytech">
+    <meta name="author" content="Khush Patel">
+    <link rel="stylesheet" href="style.css">
+    <title>Khush Patel | HTML and CSS Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Khush Patel</h1>
+        <figure>
+            <img src="Khush.jpg" alt="Khush Patel smiling" width="250" height="350">
+            <figcaption>Application Development Student at RRC Polytech</figcaption>
+        </figure>
+        <p> 📍 Winnipeg, Manitoba, Canada </p>
+        
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PROFESSIONAL SUMMARY -->
+        <section id="summary">
+            <h2>Professional Summary</h2>
+
+            <article>
+                <p>
+                    I am a <strong>disciplined</strong> and <em>self-driven</em>
+                    Application Development student currently focused on building
+                    strong fundamentals in web development.
+                </p>
+
+                <blockquote>
+                    
+                </blockquote>
+            </article>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <h3>Completed ✅</h3>
+            <ul>
+                <li>HTML5 – Semantic structure, accessibility</li>
+                <li>CSS – Layout concepts (Flexbox, Grid)</li>
+            </ul>
+
+            <h3>In Progress ⏳</h3>
+            <ol>
+                <li>JavaScript (Frontend basics)</li>
+                <li>Backend Development (Node.js / TypeScript – academic)</li>
+            </ol>
+
+            <h3>Future 🔜</h3>
+            <dl>
+                <dt>A) Full-Stack Development</dt>
+                <dd>Frontend + Backend integration</dd>
+
+                <dt>B) Cloud & Secure Coding</dt>
+                <dd>Scalable and secure systems</dd>
+            </dl>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education">
+            <h2>Education</h2>
+
+            <article>
+                <p><strong>Institution:</strong> Red River College Polytechnic</p>
+                <p><strong>Program:</strong> Application Development and Delivery</p>
+                <p><strong>Campus:</strong> Princess Street</p>
+                <p><strong>Status:</strong> International Student</p>
+
+                <h3>Current Term: Fall 2025 (Term 3)</h3>
+
+                <table border="1">
+                    <caption>Term 3 Courses</caption>
+                    <thead>
+                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Name</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>COMP-3018</td>
+                            <td>Backend Development</td>
+                        </tr>
+                        <tr>
+                            <td>COMP-3019</td>
+                            <td>Application Design</td>
+                        </tr>
+                        <tr>
+                            <td>COMP-3020</td>
+                            <td>Cloud Computing</td>
+                        </tr>
+                        <tr>
+                            <td>COMP-3021</td>
+                            <td>Secure Coding</td>
+                        </tr>
+                        <tr>
+                            <td>COMM-2176</td>
+                            <td>Communication</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Overall GPA: <mark>4.12 ⭐</mark></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </article>
+        </section>
+
+        <!-- WORK EXPERIENCE -->
+        <section id="experience">
+            <h2>Work Experience</h2>
+
+            <article>
+                <h3>🛡 GardaWorld Security</h3>
+                <p><strong>Role:</strong> Security Guard</p>
+                <p><strong>Wage:</strong> $17 CAD/hr</p>
+
+                <h4>Responsibilities:</h4>
+                <ul>
+                    <li>Patient watch in hospital settings</li>
+                    <li>Night shift monitoring</li>
+                    <li>Incident reporting</li>
+                    <li>Maintaining safety protocols</li>
+                </ul>
+
+                <p>
+                    Skills gained include
+                    <em>discipline</em>, responsibility, situational awareness,
+                    and communication under pressure.
+                </p>
+            </article>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Netflix Clone</h3>
+                <p>Built using only <strong>HTML & CSS</strong>.</p>
+                <p>Focused on layout structure and semantic tags.</p>
+            </article>
+
+            <article>
+                <h3>Amazon Clone</h3>
+                <p>Homepage clone for layout practice.</p>
+                <p><q>Practice projects, not final professional products.</q></p>
+            </article>
+        </section>
+
+
+
+        <!-- CONTACT / FORM -->
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Get in Touch</legend>
+
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name"><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email"><br><br>
+
+                    <label>Reason:</label><br>
+                    <input type="radio" id="reason-job" name="reason" value="job">
+                    <label for="reason-job">Job</label><br>
+                    <input type="radio" id="reason-network" name="reason" value="network">
+                    <label for="reason-network">Networking</label><br><br>
+
+                    <label>
+                        <input type="checkbox" name="agree">
+                        I understand this is an HTML-only demo
+                    </label><br><br>
+
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+                    <button type="submit">Send</button>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © <time datetime="2025">2025</time> Khush Patel
+            | Built with <strong>pure HTML and CSS</strong> 🧠
+        </p>
+    </footer>
+
+</body>
+
+</html>
